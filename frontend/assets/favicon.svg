@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <style>
+      .sym-stroke { stroke: url(#appleLightGrad); }
+      .sym-core { fill: url(#appleLightGrad); }
+      @media (prefers-color-scheme: dark) {
+        .sym-stroke { stroke: url(#appleDarkGrad); }
+        .sym-core { fill: url(#appleDarkGrad); }
+      }
+    </style>
+    <linearGradient id="appleLightGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0071E3" />
+      <stop offset="100%" stop-color="#1D1D1F" />
+    </linearGradient>
+    <linearGradient id="appleDarkGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5AC8FA" />
+      <stop offset="100%" stop-color="#F5F5F7" />
+    </linearGradient>
+  </defs>
+  <!-- D4 八重数学对称 · 黄金比例同心几何 -->
+  <circle class="sym-stroke" cx="32" cy="32" r="26" stroke-width="2.1" opacity="0.92" />
+  <rect class="sym-stroke" x="15.5" y="15.5" width="33" height="33" rx="7.2" stroke-width="2.1" />
+  <rect class="sym-stroke" x="15.5" y="15.5" width="33" height="33" rx="7.2" stroke-width="2.1" transform="rotate(45 32 32)" />
+  <circle class="sym-stroke" cx="32" cy="32" r="9.8" stroke-width="2" />
+  <circle class="sym-core" cx="32" cy="32" r="3.2" />
+</svg>
